@@ -1,0 +1,66 @@
+﻿Use cWebView.pkg
+Use cWebPanel.pkg
+Use cWebGroup.pkg
+Use cWebButton.pkg // Usamos botones estándar
+
+// Los "Use" de tus vistas
+Use entrenador.wo
+Use equipo.wo
+Use jugador.wo
+Use liga.wo
+Use posicion.wo
+
+Object oDashboard is a cWebView
+    Set psCaption to "Panel de Control"
+    Set peViewType to vtUndefined
+    Set pbShowCaption to False
+    
+    Object oWebMainPanel is a cWebPanel
+        Object oTiles_grp is a cWebGroup
+            Set pbShowCaption to True
+            Set psCaption to "Menú Principal"
+            Set piColumnCount to 12
+
+            Object oJugadoresBtn is a cWebButton
+                Set psCaption to "Ver Jugadores"
+                Set piColumnSpan to 6
+                Procedure OnClick
+                    Send NavigatePath of ojugador
+                End_Procedure
+            End_Object
+
+            Object oEquiposBtn is a cWebButton
+                Set psCaption to "Ver Equipos"
+                Set piColumnSpan to 6
+                Procedure OnClick
+                    Send NavigatePath of oequipo
+                End_Procedure
+            End_Object
+
+            Object oLigasBtn is a cWebButton
+                Set psCaption to "Ver Ligas"
+                Set piColumnSpan to 6
+                Procedure OnClick
+                    Send NavigatePath of oliga
+                End_Procedure
+            End_Object
+            
+            Object oEntrenadoresBtn is a cWebButton
+                Set psCaption to "Ver Entrenadores"
+                Set piColumnSpan to 6
+                Procedure OnClick
+                    Send NavigatePath of oentrenador
+                End_Procedure
+            End_Object
+
+            Object oPosicionesBtn is a cWebButton
+                Set psCaption to "Ver Posiciones"
+                Set piColumnSpan to 6
+                Procedure OnClick
+                    Send NavigatePath of oposicion
+                End_Procedure
+            End_Object
+
+        End_Object
+    End_Object
+End_Object

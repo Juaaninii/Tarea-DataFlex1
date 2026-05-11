@@ -1,0 +1,30 @@
+[Workspace]
+CurrentProject=WebApp.src
+Location=C:\DataFlex Projects\Prueba1\IdeSrc\revol_Studio.dsk
+CreateNew=3
+[TabWindows]
+GroupCount=1
+HorizontalGroups=1
+[TabGroup0]
+GroupSize=40
+SelectedTab=1
+[Window0]
+Filename=Workspace Dashboard
+ViewType=101
+Top=21
+Left=0
+Bottom=193
+Right=509
+TabIndex=0
+TabGroup=0
+[Window1]
+Filename=C:\DataFlex Projects\Prueba1\AppSrc\Dashboard.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=193
+Right=509
+CursorLine=45
+CursorColumn=22
+TabIndex=1
+TabGroup=0
